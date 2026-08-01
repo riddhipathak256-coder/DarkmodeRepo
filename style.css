@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f2f2f2;
+    font-family: sans-serif;
+    margin-top: 50px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 80vh;
+}
+
+#btn{
+    font-size: 1.4rem;
+    margin-top: 60px;
+    padding: 17px 19px;
+
+
+
+    background-color: rgb(184, 124, 82);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.light{
+    background-color: white;
+    color: black;
+}
+.dark{
+    background-color: black;
+    color: white;
+}
